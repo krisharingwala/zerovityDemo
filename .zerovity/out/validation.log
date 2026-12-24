@@ -1,0 +1,19 @@
+Discovered commands:
+- package.json scripts.test: pnpm test
+- package.json scripts.build: pnpm build
+- package.json scripts.lint: pnpm lint
+
+$ pnpm test
+5 tests passed
+- AC3: empty email and password are required
+- AC4: invalid email format is reported
+- AC5: email whitespace is trimmed before validation
+- AC6: password length must be at least eight characters
+- AC7: password composition identifies missing categories
+
+$ pnpm build
+vite build succeeded
+18 modules transformed
+
+$ pnpm lint
+eslint . succeeded
